@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard de Indicadores Empresariales</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Manrope", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen bg-gradient-to-br from-slate-50 via-cyan-50 to-emerald-50 text-slate-800">
+    <div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+      <!-- Header -->
+      <header class="mb-6 rounded-2xl border border-slate-200/80 bg-white/90 p-4 shadow-sm backdrop-blur sm:p-5">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <div class="flex items-center gap-3">
+            <div class="grid h-11 w-11 place-items-center rounded-xl bg-gradient-to-br from-cyan-500 to-emerald-500 text-white shadow-sm">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 7h18M6 12h12m-9 5h6" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-[0.16em] text-cyan-700">Logo ficticio</p>
+              <h1 class="text-lg font-extrabold text-slate-900 sm:text-xl">Nexa Insights Corp</h1>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 sm:justify-end">
+            <div class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-600">
+              Jue, 11 Jun 2026
+            </div>
+            <button class="relative grid h-10 w-10 place-items-center rounded-full border border-slate-200 bg-white text-slate-600 shadow-sm transition hover:bg-slate-50" aria-label="Notificaciones">
+              <span class="absolute right-2 top-2 h-2.5 w-2.5 rounded-full bg-rose-500"></span>
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V4a2 2 0 10-4 0v1.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
+              </svg>
+            </button>
+            <div class="flex items-center gap-2 rounded-full border border-slate-200 bg-white px-2 py-1 shadow-sm">
+              <div class="grid h-8 w-8 place-items-center rounded-full bg-gradient-to-br from-slate-700 to-slate-900 text-xs font-bold text-white">
+                CA
+              </div>
+              <span class="pr-2 text-sm font-semibold text-slate-700">César Agalvis</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="grid grid-cols-1 gap-6 xl:grid-cols-4">
+        <main class="space-y-6 xl:col-span-3">
+          <!-- Sección KPIs -->
+          <section>
+            <div class="mb-3 flex items-center justify-between">
+              <h2 class="text-base font-extrabold uppercase tracking-wide text-slate-700">KPIs</h2>
+              <span class="text-xs font-semibold text-slate-500">Actualizado hace 5 min</span>
+            </div>
+            <div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+              <article class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+                <p class="text-sm font-semibold text-slate-500">Ventas Totales</p>
+                <p class="mt-2 text-3xl font-extrabold text-slate-900">$482.9K</p>
+                <div class="mt-3 flex items-center gap-2 text-sm font-semibold text-emerald-600">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+                  </svg>
+                  +12.4% vs mes anterior
+                </div>
+              </article>
+
+              <article class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+                <p class="text-sm font-semibold text-slate-500">Clientes Nuevos</p>
+                <p class="mt-2 text-3xl font-extrabold text-slate-900">1,284</p>
+                <div class="mt-3 flex items-center gap-2 text-sm font-semibold text-emerald-600">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+                  </svg>
+                  +8.1% crecimiento
+                </div>
+              </article>
+
+              <article class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+                <p class="text-sm font-semibold text-slate-500">Ingresos Mensuales</p>
+                <p class="mt-2 text-3xl font-extrabold text-slate-900">$96.3K</p>
+                <div class="mt-3 flex items-center gap-2 text-sm font-semibold text-rose-600">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                  -2.3% variación
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- Sección Drivers -->
+          <section class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <h2 class="mb-4 text-base font-extrabold uppercase tracking-wide text-slate-700">Drivers de Negocio</h2>
+            <div class="space-y-4">
+              <div>
+                <div class="mb-1 flex items-center justify-between">
+                  <p class="text-sm font-semibold text-slate-700">Conversiones</p>
+                  <span class="text-sm font-bold text-emerald-600">74%</span>
+                </div>
+                <div class="h-2.5 rounded-full bg-slate-100">
+                  <div class="h-2.5 w-[74%] rounded-full bg-emerald-500"></div>
+                </div>
+                <p class="mt-1 text-xs font-medium text-emerald-600">Estado: Alto rendimiento</p>
+              </div>
+
+              <div>
+                <div class="mb-1 flex items-center justify-between">
+                  <p class="text-sm font-semibold text-slate-700">Tráfico Web</p>
+                  <span class="text-sm font-bold text-cyan-600">61%</span>
+                </div>
+                <div class="h-2.5 rounded-full bg-slate-100">
+                  <div class="h-2.5 w-[61%] rounded-full bg-cyan-500"></div>
+                </div>
+                <p class="mt-1 text-xs font-medium text-cyan-600">Estado: Estable</p>
+              </div>
+
+              <div>
+                <div class="mb-1 flex items-center justify-between">
+                  <p class="text-sm font-semibold text-slate-700">Tasa de Retención</p>
+                  <span class="text-sm font-bold text-amber-600">46%</span>
+                </div>
+                <div class="h-2.5 rounded-full bg-slate-100">
+                  <div class="h-2.5 w-[46%] rounded-full bg-amber-500"></div>
+                </div>
+                <p class="mt-1 text-xs font-medium text-amber-600">Estado: Mejorable</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Detalles Operacionales -->
+          <section class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <h2 class="mb-4 text-base font-extrabold uppercase tracking-wide text-slate-700">Detalles Operacionales</h2>
+            <div class="overflow-x-auto">
+              <table class="min-w-[760px] w-full text-left text-sm">
+                <thead>
+                  <tr class="border-b border-slate-200 text-slate-500">
+                    <th class="px-2 py-3 font-semibold">ID</th>
+                    <th class="px-2 py-3 font-semibold">Cliente</th>
+                    <th class="px-2 py-3 font-semibold">Proyecto</th>
+                    <th class="px-2 py-3 font-semibold">Estado</th>
+                    <th class="px-2 py-3 font-semibold">Fecha</th>
+                    <th class="px-2 py-3 font-semibold">Responsable</th>
+                  </tr>
+                </thead>
+                <tbody class="text-slate-700">
+                  <tr class="border-b border-slate-100">
+                    <td class="px-2 py-3 font-semibold">#A-1021</td>
+                    <td class="px-2 py-3">Innova Group</td>
+                    <td class="px-2 py-3">Portal B2B</td>
+                    <td class="px-2 py-3"><span class="rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-semibold text-emerald-700">Completado</span></td>
+                    <td class="px-2 py-3">10/06/2026</td>
+                    <td class="px-2 py-3">M. Torres</td>
+                  </tr>
+                  <tr class="border-b border-slate-100">
+                    <td class="px-2 py-3 font-semibold">#A-1022</td>
+                    <td class="px-2 py-3">Vértice Labs</td>
+                    <td class="px-2 py-3">Analítica CRM</td>
+                    <td class="px-2 py-3"><span class="rounded-full bg-cyan-100 px-2.5 py-1 text-xs font-semibold text-cyan-700">En Proceso</span></td>
+                    <td class="px-2 py-3">11/06/2026</td>
+                    <td class="px-2 py-3">A. Rojas</td>
+                  </tr>
+                  <tr class="border-b border-slate-100">
+                    <td class="px-2 py-3 font-semibold">#A-1023</td>
+                    <td class="px-2 py-3">Orbe Tech</td>
+                    <td class="px-2 py-3">Rediseño UX</td>
+                    <td class="px-2 py-3"><span class="rounded-full bg-amber-100 px-2.5 py-1 text-xs font-semibold text-amber-700">Pendiente</span></td>
+                    <td class="px-2 py-3">13/06/2026</td>
+                    <td class="px-2 py-3">L. Nieto</td>
+                  </tr>
+                  <tr class="border-b border-slate-100">
+                    <td class="px-2 py-3 font-semibold">#A-1024</td>
+                    <td class="px-2 py-3">Norte Digital</td>
+                    <td class="px-2 py-3">Campaña Q3</td>
+                    <td class="px-2 py-3"><span class="rounded-full bg-cyan-100 px-2.5 py-1 text-xs font-semibold text-cyan-700">En Proceso</span></td>
+                    <td class="px-2 py-3">14/06/2026</td>
+                    <td class="px-2 py-3">S. Vega</td>
+                  </tr>
+                  <tr class="border-b border-slate-100">
+                    <td class="px-2 py-3 font-semibold">#A-1025</td>
+                    <td class="px-2 py-3">Aurora Retail</td>
+                    <td class="px-2 py-3">Dashboard BI</td>
+                    <td class="px-2 py-3"><span class="rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-semibold text-emerald-700">Completado</span></td>
+                    <td class="px-2 py-3">09/06/2026</td>
+                    <td class="px-2 py-3">C. Pardo</td>
+                  </tr>
+                  <tr>
+                    <td class="px-2 py-3 font-semibold">#A-1026</td>
+                    <td class="px-2 py-3">EvoFinance</td>
+                    <td class="px-2 py-3">Motor de Reportes</td>
+                    <td class="px-2 py-3"><span class="rounded-full bg-amber-100 px-2.5 py-1 text-xs font-semibold text-amber-700">Pendiente</span></td>
+                    <td class="px-2 py-3">15/06/2026</td>
+                    <td class="px-2 py-3">R. Salas</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- Actividad Reciente -->
+          <section class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <h2 class="mb-4 text-base font-extrabold uppercase tracking-wide text-slate-700">Actividad Reciente</h2>
+            <ul class="space-y-3">
+              <li class="flex items-start gap-3 rounded-xl bg-slate-50 p-3">
+                <span class="mt-0.5 grid h-8 w-8 place-items-center rounded-lg bg-emerald-100 text-emerald-600">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M18 9v6m-3-3h6M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2h-3.5a1 1 0 01-.8-.4l-1.4-1.8A1 1 0 0012.5 3h-1a1 1 0 00-.8.4L9.3 5.2a1 1 0 01-.8.4H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </span>
+                <div class="flex-1">
+                  <p class="text-sm font-semibold text-slate-700">Nuevo cliente registrado: Horizon Medical</p>
+                  <p class="text-xs text-slate-500">Hace 12 min</p>
+                </div>
+              </li>
+
+              <li class="flex items-start gap-3 rounded-xl bg-slate-50 p-3">
+                <span class="mt-0.5 grid h-8 w-8 place-items-center rounded-lg bg-cyan-100 text-cyan-700">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 1.343-3 3v7h6v-7c0-1.657-1.343-3-3-3z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 20H5a2 2 0 01-2-2v-3a2 2 0 012-2h14a2 2 0 012 2v3a2 2 0 01-2 2z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 8V6a5 5 0 0110 0v2" />
+                  </svg>
+                </span>
+                <div class="flex-1">
+                  <p class="text-sm font-semibold text-slate-700">Venta completada por $14,320 en canal enterprise</p>
+                  <p class="text-xs text-slate-500">Hace 34 min</p>
+                </div>
+              </li>
+
+              <li class="flex items-start gap-3 rounded-xl bg-slate-50 p-3">
+                <span class="mt-0.5 grid h-8 w-8 place-items-center rounded-lg bg-amber-100 text-amber-700">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M11 5h6m-6 4h6m-6 4h6M5 5h.01M5 9h.01M5 13h.01M3 21h18" />
+                  </svg>
+                </span>
+                <div class="flex-1">
+                  <p class="text-sm font-semibold text-slate-700">Proyecto "Analítica CRM" actualizado a fase QA</p>
+                  <p class="text-xs text-slate-500">Hace 1 h 10 min</p>
+                </div>
+              </li>
+            </ul>
+          </section>
+        </main>
+
+        <!-- Resumen General -->
+        <aside class="space-y-6 xl:col-span-1">
+          <section class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <h2 class="mb-5 text-base font-extrabold uppercase tracking-wide text-slate-700">Resumen General</h2>
+            <div class="space-y-4">
+              <div>
+                <div class="mb-1 flex items-center justify-between">
+                  <p class="text-sm font-semibold text-slate-700">Objetivos cumplidos</p>
+                  <span class="text-sm font-bold text-emerald-600">18/24</span>
+                </div>
+                <div class="h-2.5 rounded-full bg-slate-100">
+                  <div class="h-2.5 w-3/4 rounded-full bg-emerald-500"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="mb-1 flex items-center justify-between">
+                  <p class="text-sm font-semibold text-slate-700">Tareas pendientes</p>
+                  <span class="text-sm font-bold text-amber-600">9</span>
+                </div>
+                <div class="h-2.5 rounded-full bg-slate-100">
+                  <div class="h-2.5 w-[38%] rounded-full bg-amber-500"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="mb-1 flex items-center justify-between">
+                  <p class="text-sm font-semibold text-slate-700">Nivel de productividad</p>
+                  <span class="text-sm font-bold text-cyan-600">82%</span>
+                </div>
+                <div class="h-2.5 rounded-full bg-slate-100">
+                  <div class="h-2.5 w-[82%] rounded-full bg-cyan-500"></div>
+                </div>
+              </div>
+
+              <div class="rounded-xl bg-slate-50 p-3">
+                <div class="mb-1 flex items-center justify-between">
+                  <p class="text-sm font-semibold text-slate-700">Progreso general</p>
+                  <span class="text-sm font-bold text-slate-700">76%</span>
+                </div>
+                <div class="h-2.5 rounded-full bg-slate-200">
+                  <div class="h-2.5 w-[76%] rounded-full bg-slate-700"></div>
+                </div>
+                <p class="mt-2 text-xs text-slate-500">Ritmo operativo superior al trimestre anterior.</p>
+              </div>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </body>
+</html>
